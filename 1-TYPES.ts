@@ -4,7 +4,7 @@ let userName:string = "Reshma";
 let isActive : boolean = false;
 let decimal : number = 6;
 
-//console.log(isActive);
+console.log(isActive);
 
 // SPECIAL TYPES
 let v: any = 3;
